@@ -1,3 +1,5 @@
+> **Deprecated.** This skill is archived and no longer maintained. Check current game builds before using its examples.
+
 # wow-addon-dev — a WoW addon-development skill for AI coding agents
 
 A self-contained [Agent Skill](https://agentskills.io) that turns a general-purpose AI coding agent (Claude Code, Codex CLI, Gemini CLI, GitHub Copilot CLI, or anything else that loads `SKILL.md`-style packages) into a competent World of Warcraft addon developer and addon-folder manager.

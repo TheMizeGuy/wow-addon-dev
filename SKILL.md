@@ -1,15 +1,15 @@
 ---
 name: wow-addon-dev
-description: This skill should be used when the user wants to "create a WoW addon", "write a World of Warcraft addon", "edit my .toc file", "fix a Lua error in WoW", "debug an addon", "install a WoW addon", "update Interface version", "package an addon", "publish to CurseForge", asks about WoW addon API, taint, secret values, private auras, SavedVariables, Ace3, AceDB, BugSack, encounter detection, slash commands, secure templates, or troubleshoots a specific named addon (ElvUI, WeakAuras, Plater, DBM, BigWigs, Details!, RaiderIO, Auctionator, Bagnon, etc.), or mentions "my addon", an "AddOns folder" issue, addons "disappearing" or "not showing up", an "out of date" warning, or anything related to World of Warcraft addon development and management. Covers retail (Midnight 12.0+), Classic, and addon distribution.
+description: Deprecated and archived. Historical reference for WoW addon development on Retail Midnight and Classic. Use only when someone explicitly asks for this archived skill.
 ---
 
 # World of Warcraft Addon Development & Management
 
-This skill makes the agent proficient at the full lifecycle of WoW addons: writing them, debugging them, installing them, packaging them, and managing the AddOns folder. Tuned for retail Midnight (Interface 12.0.x) with explicit handling for the breaking changes that arrived with that patch (CLEU removal, Secret Values, private auras), plus Classic variants and multi-version TOCs.
+> **Deprecated.** This skill is archived and no longer maintained. Check current game builds before using its examples.
 
 ## When this skill applies
 
-Use whenever the user mentions WoW, World of Warcraft, an addon, an `.toc` file, a `.lua` file inside `Interface\AddOns`, BugSack/BugGrabber Lua errors, ElvUI/WeakAuras/DBM/Plater behavior questions, encounter scripting, a `_retail_` or `_classic_` install, `SavedVariables`, slash command registration, taint, or anything that smells like the WoW UI.
+Consult this archive only on explicit request. Verify build numbers, APIs and deployment instructions against the target client.
 
 ## Typical WoW environment
 
